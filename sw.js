@@ -1,7 +1,7 @@
 // Guarda la aplicación en el dispositivo para que abra sin conexión. La compilación rellena la versión y la lista.
 // Solo toca archivos de la propia app: los datos están en IndexedDB y la nube va siempre por la red.
-const VERSION = '33164a59159b'
-const ARCHIVOS = ["./assets/index-BTkPVGUP.js","./assets/index-BqNZ97Fx.css","./assets/inter-latin-ext-opsz-normal-DpK-iCPk.woff2","./assets/inter-latin-opsz-normal-BwkfbSeq.woff2","./assets/supabase-DG4OrPRc.js","./icono-180.png","./icono-192.png","./icono-512-recortable.png","./icono-512.png","./icono.svg","./index.html","./manifest.webmanifest"]
+const VERSION = 'e6a8757e9c86'
+const ARCHIVOS = ["./assets/index-Bn_B2Rr_.js","./assets/index-CusGNaz9.css","./assets/inter-latin-ext-opsz-normal-DpK-iCPk.woff2","./assets/inter-latin-opsz-normal-BwkfbSeq.woff2","./assets/supabase-C6TZGAvJ.js","./icono-180.png","./icono-192.png","./icono-512-recortable.png","./icono-512.png","./icono.svg","./index.html","./manifest.webmanifest"]
 const PREFIJO = 'organizopo-app-'
 
 self.addEventListener('install', (e) => {
